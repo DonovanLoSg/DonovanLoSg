@@ -21,11 +21,11 @@ My professional experience spans digital transformation, project management, bus
 | Project management | Full-stack web development |
 | Requirements engineering | Solution prototyping |
 
-## Selected projects
+## Featured project
 
-| Project | Focus |
-| --- | --- |
-| [The Measure of Being](https://github.com/DonovanLoSg/the-measure-of-being-flipbook) | Digital publishing and interactive product experience |
+**[The Measure of Being — Interactive Flipbook](https://github.com/DonovanLoSg/the-measure-of-being-flipbook)**
+
+Digital publishing and interactive product experience. [Explore the book preview](https://flipbook.donovanlo.sg/).
 
 ## Professional development
 
