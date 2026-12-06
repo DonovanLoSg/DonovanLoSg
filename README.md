@@ -25,9 +25,6 @@ My professional experience spans digital transformation, project management, bus
 
 | Project | Focus |
 | --- | --- |
-| [Forex Backtesting](https://github.com/DonovanLoSg/forexbacktesting) | Interactive financial strategy simulation and decision support |
-| [Cleaning D'Solutions](https://github.com/DonovanLoSg/cleaning-dsolutions) | Data-centric information platform and requirements design |
-| [E-Commerce Platform](https://github.com/DonovanLoSg/project4) | Digital commerce and transaction management prototype |
 | [The Measure of Being](https://github.com/DonovanLoSg/the-measure-of-being-flipbook) | Digital publishing and interactive product experience |
 
 ## Professional development
