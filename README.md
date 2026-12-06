@@ -21,7 +21,11 @@ My professional experience spans digital transformation, project management, bus
 | Project management | Full-stack web development |
 | Requirements engineering | Solution prototyping |
 
-## Featured project
+## Featured projects
+
+**[Timekeeper](https://github.com/DonovanLoSg/timekeeper)**
+
+A configurable presentation time management application demonstrating business problem-solving, digital product design and AI-assisted development. [Launch Timekeeper](https://timekeeper.donovanlo.sg/).
 
 **[The Measure of Being — Interactive Flipbook](https://github.com/DonovanLoSg/the-measure-of-being-flipbook)**
 
