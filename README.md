@@ -25,7 +25,7 @@ My professional experience spans digital transformation, project management, bus
 
 **[Timekeeper](https://github.com/DonovanLoSg/timekeeper)**
 
-A configurable presentation time management application demonstrating business problem-solving, digital product design and AI-assisted development. [Launch Timekeeper](https://timekeeper.donovanlo.sg/).
+A configurable presentation time management application demonstrating business problem-solving, digital product design and AI-assisted development. [Launch Timekeeper](https://timekeeper.lucid-methods.com/).
 
 **[The Measure of Being — Interactive Flipbook](https://github.com/DonovanLoSg/the-measure-of-being-flipbook)**
 
